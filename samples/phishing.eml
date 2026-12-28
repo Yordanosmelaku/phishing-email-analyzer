@@ -1,0 +1,10 @@
+From: "Example Bank Support" <support@mail-alerts.example.net>
+Reply-To: help@collect.example.org
+To: user@example.com
+Subject: Urgent: your account will be suspended
+Authentication-Results: mx.example.com; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<p>We saw unusual activity. Verify your account within 24 hours:</p>
+<a href="http://203.0.113.50/login">https://www.bank.example</a>
